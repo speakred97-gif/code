@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>像素赛博朋克待办</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <main class="container">
+      <header class="header">
+        <h1 class="glitch" data-text="像素待办">像素待办</h1>
+        <p class="subtitle">赛博朋克任务板</p>
+      </header>
+
+      <section class="controls">
+        <input id="todo-input" type="text" placeholder="输入任务并回车" autocomplete="off" />
+        <button id="add-btn" class="btn">添加</button>
+      </section>
+
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+      <footer class="footer">
+        <span id="count">0 个任务</span>
+        <button id="clear-btn" class="btn btn-ghost">清除已完成</button>
+      </footer>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
